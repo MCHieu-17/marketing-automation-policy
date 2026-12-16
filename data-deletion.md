@@ -25,11 +25,3 @@ You can also revoke the application's access to your Facebook account:
 5. Select Remove.
 
 Revoking permissions prevents further authorized access but does not automatically delete previously stored data from our application.
-
-## Contact
-
-Application: Marketing Automation
-
-Operator: [Official company name]
-
-Email: [Official support email]
