@@ -48,10 +48,3 @@ Users may also revoke application permissions through their Facebook account set
 
 We may update this Privacy Policy to reflect changes in our services, data processing practices, or applicable requirements.
 
-## 9. Contact Us
-
-Application: Marketing Automation
-
-Operator: [Official company name]
-
-Email: [Official support email]
